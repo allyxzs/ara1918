@@ -1,0 +1,8 @@
+{
+  "meat": "pork_shoulder",
+  "weight_kg": 3.4,
+  "smoker_temp_c": 115,
+  "wood": "oak",
+  "rub_salt_pct": 0.9,
+  "wrap": true
+}
